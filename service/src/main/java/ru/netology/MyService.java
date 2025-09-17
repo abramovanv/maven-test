@@ -16,6 +16,7 @@ public class MyService {
         myEntity.setId(UUID.randomUUID());
         db.setMyEntity(myEntity);
         return myEntity;
+
     }
 
     public MyEntity getMyEntity() {
